@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Shop Management System</title>
+    <!-- daisyUI -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@4.12.24/dist/full.min.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- google font (noto serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      .noto-serif {
+        font-family: "Noto Serif", serif;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="md:container mx-auto">
+      <!-- navbar -->
+      <div class="navbar bg-base-100">
+        <div class="navbar-start">
+          <div class="dropdown">
+            <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h8m-8 6h16"
+                />
+              </svg>
+            </div>
+            <ul
+              tabindex="0"
+              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow"
+            >
+              <li><a>Home</a></li>
+              <li>
+                <a>Contact</a>
+                <ul class="p-2">
+                  <li><a class="text-black">01866663998</a></li>
+                  <li><a class="text-black">support@rabinmart.com</a></li>
+                </ul>
+              </li>
+              <li><a>Shop</a></li>
+              <li><a>About us</a></li>
+            </ul>
+          </div>
+          <a class="btn btn-ghost text-xl noto-serif"
+            ><span class="text-[#E95A08] font-bold text-4xl">RABIN</span>
+            <span class="text-[#000000] text-4xl">MART</span></a
+          >
+        </div>
+        <div class="navbar-center hidden lg:flex">
+          <ul class="menu menu-horizontal px-1">
+            <li><a class="font-medium text-[1.02rem]">Home</a></li>
+            <li>
+              <details>
+                <summary class="font-medium text-[1.02rem] text-[#8987A1]">
+                  Contact
+                </summary>
+                <ul class="p">
+                  <li><a class="text-black">Rafin-01866663998</a></li>
+                  <li><a class="text-black">support@rabinmart.com</a></li>
+                </ul>
+              </details>
+            </li>
+            <li><a class="font-medium text-[1.02rem]">Shop</a></li>
+            <li><a class="font-medium text-[1.02rem]">About us</a></li>
+          </ul>
+        </div>
+        <div class="navbar-end">
+          <a
+            class="btn bg-gradient-to-r from-[#A4BC46] to-[#85A019] text-white w-[110px] text-[16px]"
+            href="#login"
+            >Login</a
+          >
+        </div>
+      </div>
+
+      <!-- carousel -->
+      <div class="carousel w-full h-[550px] md:h-[700px] mt-10">
+        <div id="slide1" class="carousel-item relative w-full">
+          <img src="images/slider2.png" class="w-full" />
+          <div
+            class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between"
+          >
+            <a href="#slide4" class="btn btn-circle">❮</a>
+            <a href="#slide2" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+        <div id="slide2" class="carousel-item relative w-full">
+          <img src="images/slider11.png" class="w-full" />
+          <div
+            class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between"
+          >
+            <a href="#slide1" class="btn btn-circle">❮</a>
+            <a href="#slide3" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+        <div id="slide3" class="carousel-item relative w-full">
+          <img src="images/slider3.png" class="w-full" />
+          <div
+            class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between"
+          >
+            <a href="#slide2" class="btn btn-circle">❮</a>
+            <a href="#slide4" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+        <div id="slide4" class="carousel-item relative w-full">
+          <img src="images/slider4.png" class="w-full" />
+          <div
+            class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between"
+          >
+            <a href="#slide3" class="btn btn-circle">❮</a>
+            <a href="#slide1" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="container lg:mx-auto max-w-7xl py-20">
+      <!-- women wardrobe -->
+      <section-1 class="container mx-auto my-10">
+        <h2 class="uppercase noto-serif font-bold text-[2.5rem] mb-10">
+          <span class="text-[#E95A08]">WOMEN</span>
+          <span class="text-[#000000]">Jacket</span>
+        </h2>
+
+        <!-- cards -->
+        <div class="flex gap-7 mx-auto">
+          <div class="card bg-base-100 w-96 shadow-xl">
+            <figure>
+              <img class="" src="images/jacket-1.png" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+              <h2
+                class="card-title noto-serif font-bold text-2xl text-[#363958] mb-2"
+              >
+                women jackets
+              </h2>
+              <p class="mb-2">
+                Stay warm and stylish this season with our premium women’s
+                jacket — perfect for any look, any weather!
+              </p>
+              <div class="card-actions justify-between">
+                <h1 class="text-4xl text-[#FABE4C] font-bold">$40</h1>
+                <button
+                  class="btn bg-gradient-to-r from-[#A4BC46] to-[#85A019] text-white w-[110px] text-[16px]"
+                >
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="card bg-base-100 w-96 shadow-xl">
+            <figure>
+              <img src="images/jacket-2.png" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+              <h2
+                class="card-title noto-serif font-bold text-2xl text-[#363958] mb-2"
+              >
+                women jackets
+              </h2>
+              <p class="mb-2">
+                Elevate your style with this trendy women’s jacket — where
+                comfort meets confidence!
+              </p>
+              <div class="card-actions justify-between">
+                <h1 class="text-4xl text-[#FABE4C] font-bold">$30</h1>
+                <button
+                  class="btn bg-gradient-to-r from-[#A4BC46] to-[#85A019] text-white w-[110px] text-[16px]"
+                >
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="card bg-base-100 w-96 shadow-xl">
+            <figure>
+              <img src="images/jacket-3.png" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+              <h2
+                class="card-title noto-serif font-bold text-2xl text-[#363958] mb-2"
+              >
+                women jackets
+              </h2>
+              <p class="mb-2">
+                Add a touch of elegance to your outfit with this chic and cozy
+                women’s jacket!
+              </p>
+              <div class="card-actions justify-between">
+                <h1 class="text-4xl text-[#FABE4C] font-bold">$50</h1>
+                <button
+                  class="btn bg-gradient-to-r from-[#A4BC46] to-[#85A019] text-white w-[110px] text-[16px]"
+                >
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section-1>
+
+      <!-- man wardrobe -->
+      <section-2 class="container mx-auto mt-20">
+        <h2 class="uppercase noto-serif font-bold text-[2.5rem] mt-20 mb-10">
+          <span class="text-[#E95A08]">MEN</span>
+          <span class="text-[#000000]">Jacket</span>
+        </h2>
+
+        <!-- cards -->
+        <div class="flex gap-7 mx-auto">
+          <div class="card bg-base-100 w-96 shadow-xl">
+            <figure>
+              <img class="" src="images/jacket-4.png" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+              <h2
+                class="card-title noto-serif font-bold text-2xl text-[#363958] mb-2"
+              >
+                women jackets
+              </h2>
+              <p class="mb-2">
+                Stay warm and stylish this season with our premium men’s jacket
+                — perfect for any look, any weather!
+              </p>
+              <div class="card-actions justify-between">
+                <h1 class="text-4xl text-[#FABE4C] font-bold">$40</h1>
+                <button
+                  class="btn bg-gradient-to-r from-[#A4BC46] to-[#85A019] text-white w-[110px] text-[16px]"
+                >
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="card bg-base-100 w-96 shadow-xl">
+            <figure>
+              <img src="images/jacket-5.png" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+              <h2
+                class="card-title noto-serif font-bold text-2xl text-[#363958] mb-2"
+              >
+                women jackets
+              </h2>
+              <p class="mb-2">
+                Elevate your style with this trendy men’s jacket — where comfort
+                meets confidence!
+              </p>
+              <div class="card-actions justify-between">
+                <h1 class="text-4xl text-[#FABE4C] font-bold">$30</h1>
+                <button
+                  class="btn bg-gradient-to-r from-[#A4BC46] to-[#85A019] text-white w-[110px] text-[16px]"
+                >
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="card bg-base-100 w-96 shadow-xl">
+            <figure>
+              <img src="images/jacket-6.png" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+              <h2
+                class="card-title noto-serif font-bold text-2xl text-[#363958] mb-2"
+              >
+                women jackets
+              </h2>
+              <p class="mb-2">
+                Add a touch of elegance to your outfit with this chic and cozy
+                men’s jacket!
+              </p>
+              <div class="card-actions justify-between">
+                <h1 class="text-4xl text-[#FABE4C] font-bold">$50</h1>
+                <button
+                  class="btn bg-gradient-to-r from-[#A4BC46] to-[#85A019] text-white w-[110px] text-[16px]"
+                >
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section-2>
+      <!-- bike section -->
+      <section-3 class="container mx-auto mt-20">
+        <h2 class="uppercase noto-serif font-bold text-[2.5rem] mt-20 mb-10">
+          <span class="text-[#E95A08]">Popular</span>
+          <span class="text-[#000000]">Bikes</span>
+        </h2>
+
+        <!-- cards -->
+        <div class="flex gap-7 mx-auto">
+          <div class="card bg-base-100 w-96 shadow-xl">
+            <figure>
+              <img class="" src="images/latest1.png" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+              <h2
+                class="card-title noto-serif font-bold text-2xl text-[#363958] mb-2"
+              >
+                Kawasaki Ninja 300
+              </h2>
+              <p class="mb-2">
+                "Experience freedom and power on every ride with our
+                high-performance bikes built for adventure."
+              </p>
+              <div class="card-actions justify-between">
+                <h1 class="text-4xl text-[#FABE4C] font-bold">$40</h1>
+                <button
+                  class="btn bg-gradient-to-r from-[#A4BC46] to-[#85A019] text-white w-[110px] text-[16px]"
+                >
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="card bg-base-100 w-96 shadow-xl">
+            <figure>
+              <img src="images/latest2.png" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+              <h2
+                class="card-title noto-serif font-bold text-2xl text-[#363958] mb-2"
+              >
+                Yamaha R15 V4
+              </h2>
+              <p class="mb-2">
+                Ride with style and confidence — our bikes are designed for
+                speed, comfort, and durability."
+              </p>
+              <div class="card-actions justify-between">
+                <h1 class="text-4xl text-[#FABE4C] font-bold">$5500</h1>
+                <button
+                  class="btn bg-gradient-to-r from-[#A4BC46] to-[#85A019] text-white w-[110px] text-[16px]"
+                >
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="card bg-base-100 w-96 shadow-xl">
+            <figure>
+              <img src="images/latest3.png" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+              <h2
+                class="card-title noto-serif font-bold text-2xl text-[#363958] mb-2"
+              >
+                Suzuki Gixxer SF
+              </h2>
+              <p class="mb-2">
+                Unleash your passion for the road with the sleek and powerful
+                Suzuki Gixxer SF.
+              </p>
+              <div class="card-actions justify-between">
+                <h1 class="text-4xl text-[#FABE4C] font-bold">$50</h1>
+                <button
+                  class="btn bg-gradient-to-r from-[#A4BC46] to-[#85A019] text-white w-[110px] text-[16px]"
+                >
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section-3>
+      <!-- phone section -->
+      <section-4 class="container mx-auto mt-20">
+        <h2 class="uppercase noto-serif font-bold text-[2.5rem] mt-20 mb-10">
+          <span class="text-[#E95A08]">New</span>
+          <span class="text-[#000000]">Phones</span>
+        </h2>
+
+        <!-- cards -->
+        <div class="flex gap-7 mx-auto">
+          <div class="card bg-base-100 w-96 shadow-xl">
+            <figure>
+              <img class="" src="images/phone4.jpg" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+              <h2
+                class="card-title noto-serif font-bold text-2xl text-[#363958] mb-2"
+              >
+                Iphone X
+              </h2>
+              <p class="mb-2">
+                Upgrade your world with smart technology that fits right in your
+                hand."
+              </p>
+              <div class="card-actions justify-between">
+                <h1 class="text-4xl text-[#FABE4C] font-bold">$999</h1>
+                <button
+                  class="btn bg-gradient-to-r from-[#A4BC46] to-[#85A019] text-white w-[110px] text-[16px]"
+                >
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="card bg-base-100 w-96 shadow-xl">
+            <figure>
+              <img src="images/phone3.jpg" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+              <h2
+                class="card-title noto-serif font-bold text-2xl text-[#363958] mb-2"
+              >
+                Samsung Galaxy Note 25
+              </h2>
+              <p class="mb-2">
+                "Experience crystal-clear cameras and powerful batteries —
+                perfect for your everyday life."
+              </p>
+              <div class="card-actions justify-between">
+                <h1 class="text-4xl text-[#FABE4C] font-bold">$5500</h1>
+                <button
+                  class="btn bg-gradient-to-r from-[#A4BC46] to-[#85A019] text-white w-[110px] text-[16px]"
+                >
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="card bg-base-100 w-96 shadow-xl">
+            <figure>
+              <img src="images/phone2.jpg" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+              <h2
+                class="card-title noto-serif font-bold text-2xl text-[#363958] mb-2"
+              >
+                Motorola Edge 30
+              </h2>
+              <p class="mb-2">
+                Stay connected in style with the latest smartphones designed for
+                speed and performance.
+              </p>
+              <div class="card-actions justify-between">
+                <h1 class="text-4xl text-[#FABE4C] font-bold">$100</h1>
+                <button
+                  class="btn bg-gradient-to-r from-[#A4BC46] to-[#85A019] text-white w-[110px] text-[16px]"
+                >
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- pagination -->
+        <div class="join flex justify-center py-14">
+          <input
+            class="join-item btn btn-square"
+            type="radio"
+            name="options"
+            aria-label="1"
+            checked="checked"
+          />
+          <input
+            class="join-item btn btn-square"
+            type="radio"
+            name="options"
+            aria-label="2"
+          />
+          <input
+            class="join-item btn btn-square"
+            type="radio"
+            name="options"
+            aria-label="3"
+          />
+          <input
+            class="join-item btn btn-square"
+            type="radio"
+            name="options"
+            aria-label="4"
+          />
+        </div>
+      </section-4>
+
+      
+        
+      
+    </main>
+    <footer>
+      <footer class="footer sm:footer-horizontal bg-base-200 text-base-content p-10">
+  <nav>
+    <h6 class="footer-title">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Company</h6>
+    <a class="link link-hover">About us</a>
+    <a class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+  <form>
+    <h6 class="footer-title"><Span class="text-[#E95A08]">RABIN</Span> <span class="text-[#000000]"> MART</span></h6>
+    <fieldset class="w-80">
+      <label>Enter your email address</label>
+      <div class="join">
+        <input
+          type="text"
+          placeholder="username@site.com"
+          class="input input-bordered join-item" />
+        <button class="btn join-item bg-gradient-to-r from-[#A4BC46] to-[#85A019] text-white w-[110px] text-[16px]">Subscribe</button>
+      </div>
+    </fieldset>
+  </form>
+</footer>
+    </footer>
+  </body>
+</html>
